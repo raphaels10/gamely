@@ -33,6 +33,36 @@ svg.logo {
   display: inline-block;
 }
 
+/* welcome panel animation */
+@keyframes gamely-gradient-pulse {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.welcome-panel {
+  background: linear-gradient(
+    -45deg,
+    #030712,
+    #031509,
+    #0A101D,
+    #041209,
+    #030712,
+    #101828,
+    #030712
+  );
+  background-size: 400% 400%;
+  animation: gamely-gradient-pulse 12s ease infinite;
+}
+
+.panel-title {
+  text-shadow: 0 0 30px rgba(5, 223, 114, 0.5), 0 0 70px rgba(5, 223, 114, 0.2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .welcome-panel { animation: none; }
+}
+
 /* generic page styles */
 .page-content {
   @apply my-4 mx-auto w-6xl min-w-2xl max-w-full;
