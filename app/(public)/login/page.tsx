@@ -1,4 +1,7 @@
-import { Gamepad2, Lock, User } from "lucide-react"
+"use client"
+
+import { Gamepad2 } from "lucide-react"
+import LoginForm from "@/components/auth/LoginForm"
 
 export default function LoginPage() {
   return (
@@ -28,39 +31,7 @@ export default function LoginPage() {
           </p>
         </div>
 
-        <div
-          className="w-full max-w-sm rounded-2xl border border-white/10 p-8"
-          style={{ background: "radial-gradient(circle at 50% 40%, #101828 0%, #030712 70%)" }}
-        >
-          <h2 className="form-title mb-8">Log in to Your Account</h2>
-
-          <div className="relative mb-4">
-            <User className="absolute left-3 top-1/2 -translate-y-1/2 size-4 text-body" />
-            <input
-              type="text"
-              placeholder="Username"
-              className="w-full bg-dark/60 border border-white/10 rounded-lg pl-10 pr-4 py-2.5 text-heading placeholder:text-body/60 focus:outline-none focus:border-white/30 transition-colors"
-            />
-          </div>
-
-          <div className="relative mb-6">
-            <Lock className="absolute left-3 top-1/2 -translate-y-1/2 size-4 text-body" />
-            <input
-              type="password"
-              placeholder="Password"
-              className="w-full bg-dark/60 border border-white/10 rounded-lg pl-10 pr-4 py-2.5 text-heading placeholder:text-body/60 focus:outline-none focus:border-white/30 transition-colors"
-            />
-          </div>
-
-          <div className="flex gap-3">
-            <button className="flex-1 bg-secondary text-body font-semibold rounded-lg py-2.5 hover:opacity-90 active:opacity-80 transition-opacity cursor-pointer">
-              Login
-            </button>
-            <button className="flex-1 border border-white/10 text-body rounded-lg py-2.5 hover:border-white/30 hover:text-heading transition-colors cursor-pointer">
-              Sign up
-            </button>
-          </div>
-        </div>
+        <LoginForm onSubmit={(data) => console.log(data)} />
       </div>
     </div>
   )

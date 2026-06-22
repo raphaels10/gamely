@@ -8,10 +8,10 @@ describe("LoginPage", () => {
     expect(screen.getByPlaceholderText("Password")).toBeInTheDocument()
   })
 
-  it("renders login and sign up buttons", () => {
+  it("renders login button and sign up link", () => {
     render(<LoginPage />)
     expect(screen.getByRole("button", { name: "Login" })).toBeInTheDocument()
-    expect(screen.getByRole("button", { name: "Sign up" })).toBeInTheDocument()
+    expect(screen.getByRole("link", { name: "Sign up" })).toHaveAttribute("href", "/signup")
   })
 
   it("hides the desktop visual panel on mobile", () => {
