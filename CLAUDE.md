@@ -32,6 +32,10 @@ Tailwind CSS v4 via PostCSS. Global design tokens (colors, font) are defined in 
 
 `@/` maps to the project root (e.g. `@/app/globals.css`, `@/components/Navbar`).
 
+### UI / Design workflow
+
+Before starting any UI-related task (new component, layout, visual change, styling), always invoke the `frontend-design` skill first.
+
 ### Testing
 
 Vitest with `jsdom` and `@testing-library/react`. Setup file imports `@testing-library/jest-dom/vitest`. Vitest globals are enabled, so `describe`/`it`/`expect` are available without imports.
